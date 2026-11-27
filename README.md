@@ -1,9 +1,9 @@
 <!--
   ╔══════════════════════════════════════════════════════════════╗
-  ║  PROFIL GITHUB — ZAKARIA SABI                                 ║
+  ║  PROFIL GITHUB — ZAKARIA SABI                                ║
   ║  → Repo nommé EXACTEMENT comme ton username (zaki-123610),   ║
-  ║    fichier README.md à la racine.                             ║
-  ║  → À REMPLIR : les liens marqués <!-- TODO --> ci-dessous.    ║
+  ║    fichier README.md à la racine.                            ║
+  ║  → À REMPLIR : les liens marqués <!-- TODO --> ci-dessous.   ║
   ╚══════════════════════════════════════════════════════════════╝
 -->
 
